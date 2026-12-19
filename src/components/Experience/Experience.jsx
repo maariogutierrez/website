@@ -7,7 +7,12 @@ const JOBS = [
         title: 'Research Assistant',
         company: 'GSI research group',
         organization: 'Universidad Politécnica de Madrid',
-        duration: 'Oct 2026 - Present'
+        duration: 'Oct 2026 - Present',
+        description: (
+            <>
+                Studying whether <span className='highlight'>AI models that show more empathy</span> also become <span className='highlight'>more sycophantic</span>, telling users what they want to hear.
+            </>
+        )
     },
     {
         title: 'Research Intern',
